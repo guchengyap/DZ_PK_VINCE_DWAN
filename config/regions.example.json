@@ -1,0 +1,11 @@
+{
+  "_comment": "屏幕区域配置示例（相对比例坐标，取值 0~1，相对整张截图宽高）。复制本文件为 regions.json 后按实际分辨率调整，或直接运行 tools/template_cropper.py 完成可视化标定。regions.json 为本地生成文件，已被 .gitignore 忽略。",
+  "reference": { "width": 1920, "height": 1080 },
+  "regions": {
+    "hole_cards": { "x": 0.47, "y": 0.74, "w": 0.07, "h": 0.055 },
+    "community_cards": { "x": 0.375, "y": 0.39, "w": 0.25, "h": 0.08 },
+    "pot": { "x": 0.47, "y": 0.35, "w": 0.07, "h": 0.035 },
+    "call": { "x": 0.44, "y": 0.86, "w": 0.12, "h": 0.04 },
+    "player_count": { "x": 0.02, "y": 0.02, "w": 0.06, "h": 0.04 }
+  }
+}

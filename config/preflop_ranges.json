@@ -1,0 +1,16 @@
+{
+  "_comment": "翻前起手牌范围。键为座位/位置，值为手牌组合记法列表。记法：对子如 AA、口袋对 KK；同花连张如 AKs（s = suited 同花）；不同花如 AKo（o = offsuit 不同花）；后缀 + 表示含该手牌及以上区间。当前仅作占位示例，完整范围后续按策略补充。",
+  "notation": {
+    "s": "同花 suited",
+    "o": "不同花 offsuit",
+    "+": "含该手牌及更强区间"
+  },
+  "positions": {
+    "UTG": ["AA", "KK", "QQ", "JJ", "TT", "AKs", "AQs", "AKo"],
+    "MP": ["AA", "KK", "QQ", "JJ", "TT", "99", "88", "AKs", "AQs", "AJs", "AKo", "AQo"],
+    "CO": [],
+    "BTN": [],
+    "SB": [],
+    "BB": []
+  }
+}

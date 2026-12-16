@@ -1,0 +1,52 @@
+{
+  "app": {
+    "name": "DZ_PK_VINCE_DWAN",
+    "version": "0.3.0",
+    "description": "本地离线复盘与胜率参考工具"
+  },
+  "privacy": {
+    "offline_only": true,
+    "no_memory_read": true,
+    "no_operation_simulation": true,
+    "no_network_api": true,
+    "local_ollama_only": true
+  },
+  "runtime": {
+    "log_level": "INFO",
+    "log_max_bytes": 5242880,
+    "log_backup_count": 3
+  },
+  "capture": {
+    "monitor": 1,
+    "screenshot_format": "png",
+    "capture_interval_ms": 1000
+  },
+  "table": {
+    "seats": 6,
+    "deck_size": 52,
+    "record_hand_history": true,
+    "big_blind": 500
+  },
+  "odds": {
+    "monte_carlo_simulations": 5000
+  },
+  "engine": {
+    "default_opponents": 1,
+    "hero_stack": 20000
+  },
+  "llm": {
+    "enabled": true,
+    "host": "http://127.0.0.1:11434",
+    "model": "qwen3:8b",
+    "keep_alive": "30m",
+    "timeout_sec": 120,
+    "load_timeout_sec": 300,
+    "temperature": 0.3,
+    "num_predict": 180
+  },
+  "overlay": {
+    "width": 440,
+    "always_on_top": true,
+    "hotkey": "F2"
+  }
+}

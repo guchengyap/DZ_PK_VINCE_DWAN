@@ -1,0 +1,21 @@
+# DZ_PK_VINCE_DWAN 依赖清单
+
+# 屏幕采集
+mss>=9.0.0
+
+# 图像 / 识别（牌面与数字识别均基于 OpenCV 模板匹配，零额外 OCR 库）
+numpy>=1.26.0
+opencv-python>=4.9.0
+Pillow>=10.0.0
+
+# 置顶浮窗界面（PySide6）
+PySide6>=6.7.0
+
+# 仅用于访问本机 127.0.0.1:11434 的 Ollama HTTP 接口（不访问外网）
+requests>=2.31.0
+
+# 牌力评估：官方 eval7 优先。官方包没有 Python 3.14 的预编译轮子，源码编译
+# 需要 Microsoft Visual C++ 构建工具；若你的环境可安装，取消下一行注释即可
+# 自动启用（core/equity_engine.py 优先使用官方 eval7，否则回退到内置的
+# core/eval7_compat.py 纯 Python 兼容实现，接口与牌力比较语义一致）。
+# eval7>=0.1.10

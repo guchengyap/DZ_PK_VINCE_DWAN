@@ -1,0 +1,57 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+
+# ===== 虚拟环境 =====
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ===== IDE / 编辑器 =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ===== 缓存与测试 =====
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ===== 日志 =====
+*.log
+
+# ===== 运行时数据（本地生成，不入库）=====
+runtime_data/
+
+# ===== 本地区域配置（由 regions.example.json 复制而来）=====
+config/regions.json
+
+# ===== 本地牌面模板图片 =====
+templates/cards/*.png
+templates/cards_hole/*.png
+templates/cards_old/*.png
+
+# ===== 本地数字模板图片 =====
+templates/digits/*.png
+templates/digits_btn/*.png
+
+# ===== 本地标定用整屏截图 / 临时产物 =====
+/screenshot.png
+*.tmp
+*.bak
+_*/
